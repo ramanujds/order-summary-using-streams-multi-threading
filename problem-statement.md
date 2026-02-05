@@ -30,7 +30,7 @@ public class Order {
 3. **Top 3 categories by revenue** (`Map<String, Double>` sorted descending)
 
 
-**Deliverable:** `OrderAnalytics.java` with 3 public methods returning these results.
+**Deliverable:** `com.greenko.model.OrderAnalytics.java` with 3 public methods returning these results.
 
 **Scoring:** 30 points (correctness + streams usage).
 
